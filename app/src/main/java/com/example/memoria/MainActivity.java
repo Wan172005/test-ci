@@ -21,9 +21,9 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_);
 
-        BottomNavigationView bottomNavigationView =
+        BottomNavigationView bottomNavigationView 
                 findViewById(R.id.bottomNavigationView);
 
         NavHostFragment navHostFragment =
